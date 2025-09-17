@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+.hide{
+    display: none;
+}
+body{
+background-color: antiquewhite;    
+border: 20px dotted rgb(7, 77, 7); 
+
+}
+.firstp{
+  width: 40%;
+  margin-left: 20px;
+}
+.firstimg{
+  margin-left: 60px;
+  width: 200px;
+  border-radius: 30px;
+}
+button{
+text-align: center;
+margin: 150px;
+margin-left: 350px;
+padding: 150px;
+font-size: 50px;
+background-color: aquamarine;
+cursor: pointer;
+}
+button:hover{
+  border: 15px solid green;
+  border-radius: 80px;
+}
+  
+button:focus{
+background-color: lawngreen;
+  color: green;
+  border: 10px dotted lightgreen;
+  border-radius: 30px;
+
+}
+.marqueediv{
+  display: flex;
+}
+  .marquee {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    box-sizing: border-box;
+    animation: marquee 20s linear infinite;
+  }
+
+  @keyframes marquee {
+    0%   { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+
+  .marquee-container {
+    width: 100%;
+    max-width: 1200px; /* laptop screen limit */
+    margin: 0 auto; /* center on screen */
+    overflow: hidden;
+    background-color: #f9f9f9;
+    padding: 10px 0;
+  }
+
+  .marquee {
+    display: inline-block;
+    white-space: nowrap;
+    animation: marquee 12s linear infinite;
+    font-size: 24px;
+    font-weight: bold;
+    color: darkgreen;
+  }
+
+  @keyframes marquee {
+    0%   { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+  }
+
+#cen{
+  /* text-align: center; */
+margin: 40%;
+
+}
+
+
+
+
+
+</style>
+
+<body>
+  <div class="marquee-container">
+
+  <div class="marqueediv">
+  <div class="marquee">ٱلصَّلَاةُ وَٱلسَّلَامُ عَلَيْكَ يَا رَسُولَ ٱللّٰهِ</div>
+  <div class="marquee">ٱلصَّلَاةُ وَٱلسَّلَامُ عَلَيْكَ يَا حَبِيبَ ٱللّٰهِ</div>
+  <div class="marquee">ٱلصَّلَاةُ وَٱلسَّلَامُ عَلَيْكَ يَا نَبِيَّ ٱللّٰهِ</div>
+  <div class="marquee">ٱلصَّلَاةُ وَٱلسَّلَامُ عَلَيْكَ يَا خَيْرَ خَلْقِ ٱللّٰهِ</div>
+  </div>
+  </div>
+    <div id="img" class="hide first">
+      <img class="firstimg" src="./Madinah.jpg" alt="" width="100px" height="180px">
+      <p class="firstp">مدینہ منورہ... وہ شہر مقدس جہاں سے اسلام کی روشنی ساری دنیا میں پھیلی۔ یہ وہ بستی ہے جسے اللہ کے محبوب ﷺ نے اپنا مسکن بنایا۔ مدینہ کی گلیاں، اس کی ہوائیں، اس کی فضا—سب عاشقانِ رسول کے دلوں کو سکون عطا کرتی ہیں۔"
+</p>
+    </div>
+     <button id="dd" onclick="showImage()">Click for Surprise</button>
+      
+     <div id="migrate" class="hide">
+      <!-- <div id="cen"> -->
+      <img src="./old Madiinah Pic.jpg" alt="" height="300" width="300">
+      <p>ہجرتِ مدینہ، اسلامی تاریخ کا سب سے اہم موڑ تھا۔<br> جب حضور اکرم ﷺ مکہ مکرمہ سے مدینہ منورہ تشریف لائے، تو یہاں کے لوگوں نے والہانہ انداز میں <br>آپ ﷺ کا استقبال کیا۔ یثرب کا یہ شہر اب 'مدینۃ النبی' کہلایا۔"
+</p>
+
+     </div>
+     <button id="cd" onclick="Migrate()">Migration</button>
+
+     <div id="Beauty" class="hide">
+        <img src="./Beauty.jpg" alt="" height="300" width="300" >
+        <p>مسجدِ نبوی ﷺ وہ مرکز ہے جہاں سے دینِ اسلام کی تعلیمات کا آغاز ہوا۔ آج یہ مسجد دنیا کے سب سے بڑے اور مقدس مقامات میں سے ایک ہے۔ سبز گنبد، جس کے نیچے آپ ﷺ آرام فرما ہیں، عاشقانِ رسول کے لیے محبت اور عقیدت کی علامت ہے۔"</p>
+
+
+     </div>
+       <button id="bd" onclick="beauty()">Beauty</button>
+
+      <div id="roza" class="hide">
+        <img src="./Roza.jpg" alt="" height="300" width="300">
+        <p>یہاں کا سب سے مقدس مقام روضہ رسول ﷺ ہے۔<br> ہر مسلمان کی دلی خواہش ہوتی ہے کہ وہ سلام پیش کرے،<br> اور قریب کھڑے ہوکر درود و سلام کی سعادت حاصل کرے۔</p>
+
+
+      </div>
+      <button id="ad" onclick="Roza()">Roza e Rasool</button>
+
+
+     <div id="fazail" class="hide">
+       <img src="./Dates.webp" alt="" height="300" width="300">
+        <p>مدینہ کی خاک بھی متبرک ہے۔<br> حضور ﷺ نے فرمایا: *جو شخص مدینہ کی سختیوں پر صبر کرے گا، میں اس کی شفاعت کروں گا۔* <br>اس شہر کی فضا رحمت و برکت سے بھری ہوئی ہے۔"
+</p>
+     </div>
+     <button id="md" onclick="Fazail()">Fazail</button>
+
+     <div id="end" class="hide">
+        <img src="./IMG_20240206_111437_161.jpg" alt=""  height="300" width="300">
+     <p>مدینہ منورہ صرف ایک شہر نہیں، یہ ایمان والوں کے دلوں کی دھڑکن ہے۔<br> یہ وہ جائے سکون ہے جہاں دل کو راحت، روح کو سکون اور ایمان کو تازگی ملتی ہے۔<br> اللہ تعالیٰ ہر مسلمان کو بار بار مدینہ منورہ کی حاضری نصیب فرمائے۔ آمین۔</p> 
+    </div>
+      <button id="nd" onclick="End()">Thanks For Visit,</button>
+      <!-- </spain> --> 
+      <div class="marquee-container">
+        <div class="marqueediv">
+  <div class="marquee">ٱلصَّلَاةُ وَٱلسَّلَامُ عَلَيْكَ يَا رَسُولَ ٱللّٰهِ</div>
+  <div class="marquee">ٱلصَّلَاةُ وَٱلسَّلَامُ عَلَيْكَ يَا حَبِيبَ ٱللّٰهِ</div>
+  <div class="marquee">ٱلصَّلَاةُ وَٱلسَّلَامُ عَلَيْكَ يَا نَبِيَّ ٱللّٰهِ</div>
+  <div class="marquee">ٱلصَّلَاةُ وَٱلسَّلَامُ عَلَيْكَ يَا خَيْرَ خَلْقِ ٱللّٰهِ</div>
+  </div>
+  </div>
+    <script src="Index.js"></script>
+</body>
+</html>
